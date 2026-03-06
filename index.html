@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Pagina de Deportes </title>
+<style>
+body{
+    margin:0;
+    text-align:center;
+    color:white;
+    font-family:Arial;
+    font-size:80px;
+    background-color:green;
+}
+.menu{
+    background-color:darkgreen;
+    padding:20px;
+}
+
+.menu a{
+    text-decoration:none;
+}
+
+
+.boton{
+    padding:10px 20px;
+    margin:5px;
+    font-size:18px;
+    background-color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.boton:hover{
+    background-color:red;
+    color:white;
+}
+
+.seccion{
+   padding:60px;
+   color:white;
+}
+
+.caja{
+   width:500px;
+   height:150px;
+   font-size:18px;
+   padding:10px;
+}
+
+.boton-enviar{
+   margin-top:15px;
+   padding:10px 25px;
+   font-size:18px;
+   background-color:darkgreen;
+   color:white;
+   border:none;
+   border-radius:5px;
+   cursor:pointer;
+}
+
+.boton-enviar:hover{
+   background-color:red;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="menu">
+    <a href="#inicio"> <button class="boton">INICIO</button></a>
+    <a href="#historia"><button class="boton">HISTORIA</button></a>
+    <a href="#videos"><button class="boton">VIDEOS</button></a>
+    <a href="#mapa"><button class="boton">MAPA</button></a>
+    <a href="#contactanos"><button class="boton">CONTACTANOS</button></a>
+</div>
+
+<div id="inicio" class="seccion">
+   <h2>Página de Futbol</h2>
+<img src="oso_.jpg" width="900">
+</div>
+
+<div id="historia" class="seccion">
+   <h2>Historia del Futbol</h2>
+   <p style="font-size:35px;text-align:justify;"> El fútbol, tal como lo conocemos hoy, es el resultado de una larga evolución histórica. Aunque su forma moderna nació en el siglo XIX, sus raíces se remontan a civilizaciones antiguas que ya practicaban juegos con pelota.
+
+En la antigua China existía el cuju, un juego militar que consistía en patear una pelota de cuero hacia una red. En Mesoamérica, los pueblos originarios practicaban el juego de pelota con significados rituales. En Europa medieval también se jugaban versiones rudimentarias, muchas veces violentas y sin reglas claras, donde pueblos enteros participaban intentando llevar una pelota de un lugar a otro.
+
+El fútbol moderno comenzó a tomar forma en Inglaterra durante el siglo XIX. En 1863 se fundó la The Football Association en Londres, estableciendo reglas oficiales que diferenciaron el fútbol del rugby. A partir de ese momento, el deporte empezó a organizarse y expandirse rápidamente por Europa y el mundo gracias al comercio, los estudiantes y los trabajadores británicos.
+
+En 1904 se creó la FIFA (Federación Internacional de Fútbol Asociación), encargada de regular el fútbol a nivel mundial. En 1930 se celebró el primer Mundial en Uruguay, marcando el inicio de la competencia más importante del planeta.
+
+Con el paso del tiempo, el fútbol se convirtió en el deporte más popular del mundo. Grandes figuras como Pelé, Diego Maradona y Lionel Messi dejaron huella con su talento y ayudaron a que millones de personas se apasionaran por este juego.
+
+Hoy en día, el fútbol no solo es un deporte, sino un fenómeno cultural que une continentes, genera identidad y despierta emociones intensas. Desde una cancha de barrio hasta un estadio mundialista, el fútbol sigue siendo un lenguaje universal que conecta a las personas sin importar su idioma o país. 
+</p>
+</div>
+
+<div id="videos" class="seccion">
+   <h2>Videos de Futbol</h2> 
+    <video width="800" controls>
+        <source src="video3.mp4" type="video/mp4">
+        </div>
+</div>
+
+<div id="mapa" class="seccion">
+   <h2>Mapa del Stadium de Oruro</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9026.57411121411!2d-67.09961011884435!3d-17.969108259197586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e2b0a469ef1571%3A0x69733ed8ea2df9f4!2sParque%20de%20la%20Uni%C3%B3n%20Nacional!5e0!3m2!1ses!2sbo!4v1772802424375!5m2!1ses!2sbo" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+<div id="contactanos" class="seccion">
+   <h2>Mandanos mensaje</h2>
+   <p style="font-size:25px;">Escribe tu mensaje :</p>
+   <textarea class="caja" placeholder="Escribe tu mensaje aqui..."></textarea>
+   <br>
+   <button class="boton-enviar">Enviar por correo</button>
+</div>
+
+</body>
+</html>					
